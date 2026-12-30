@@ -79,7 +79,7 @@ This is **course 3 of 12**, and foundation 3 of 4.
 | 1 | [Linux for AI/ML Systems](https://github.com/Here2ServeU/linux-for-ai-ml-systems) |
 | 2 | [Python for AI/ML Systems](https://github.com/Here2ServeU/python-for-ai-ml-systems) |
 | **3** | **DevOps for AI/ML Systems: you are here** |
-| 4 | [Cloud for AI/ML Systems](https://github.com/Here2ServeU/cloud-for-ai-ml-systems) |
+| 4 | [Cloud for AI/ML Systems](https://github.com/Here2ServeU/cloud-for-ai-ml-systems-student) |
 
 You can start here, even if you did not do the first two.
 
