@@ -176,7 +176,7 @@ Can you do these without help?
 
 ## What next?
 
-- Take the next course, [Cloud for AI/ML Systems](https://github.com/Here2ServeU/cloud-for-ai-ml-systems).
+- Take the next course, [Cloud for AI/ML Systems](https://github.com/Here2ServeU/cloud-for-ai-ml-systems-student).
 - Teach one lesson to a friend. It is the best way to find out what you know.
 
 Well done. You built it, you shipped it, you broke it, and you fixed it.
