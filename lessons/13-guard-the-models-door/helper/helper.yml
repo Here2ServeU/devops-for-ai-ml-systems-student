@@ -1,0 +1,17 @@
+name: helper
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test, train, judge, pack
+        run: bash helper/pipeline.sh

@@ -1,0 +1,8 @@
+groups:
+  - name: bakery
+    rules:
+      - alert: ShopIsClosed
+        expr: up{job="shop"} == 0
+        for: 15s
+        annotations:
+          summary: The shop does not answer. Look at docker compose ps.
